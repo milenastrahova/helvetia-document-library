@@ -1,0 +1,36 @@
+test_english_defaults (test_cli.CliTests.test_english_defaults) ... ok
+test_oversized_input_rejected_without_output (test_cli.CliTests.test_oversized_input_rejected_without_output) ... ok
+test_balance (test_composition.CompositionTests.test_balance) ... ok
+test_concurrent_publication (test_composition.CompositionTests.test_concurrent_publication) ... ok
+test_currency (test_composition.CompositionTests.test_currency) ... ok
+test_date_range (test_composition.CompositionTests.test_date_range) ... ok
+test_dtd (test_composition.CompositionTests.test_dtd) ... ok
+test_duplicate (test_composition.CompositionTests.test_duplicate) ... ok
+test_empty (test_composition.CompositionTests.test_empty) ... ok
+test_extra_file_rejected (test_composition.CompositionTests.test_extra_file_rejected) ... ok
+test_fo_structure (test_composition.CompositionTests.test_fo_structure) ... ok
+test_invalid_locale (test_composition.CompositionTests.test_invalid_locale) ... ok
+test_invalid_schema (test_composition.CompositionTests.test_invalid_schema) ... ok
+test_locales (test_composition.CompositionTests.test_locales) ... ok
+test_locked_release_rejected (test_composition.CompositionTests.test_locked_release_rejected) ... ok
+test_long_document (test_composition.CompositionTests.test_long_document) ... ok
+test_manifest_verification_and_tamper (test_composition.CompositionTests.test_manifest_verification_and_tamper) ... ok
+test_precision (test_composition.CompositionTests.test_precision) ... ok
+test_publication_failure_rolls_back (test_composition.CompositionTests.test_publication_failure_rolls_back) ... ok
+test_reject_overwrite (test_composition.CompositionTests.test_reject_overwrite) ... ok
+test_all_locales_pdf_pagination_and_order (test_loan.LoanTests.test_all_locales_pdf_pagination_and_order) ... ok
+test_anchor_date_and_leap_year (test_loan.LoanTests.test_anchor_date_and_leap_year) ... ok
+test_dtd_and_size (test_loan.LoanTests.test_dtd_and_size) ... ok
+test_fo_row_structure_and_total (test_loan.LoanTests.test_fo_row_structure_and_total) ... ok
+test_half_cent_rounds_up (test_loan.LoanTests.test_half_cent_rounds_up) ... ok
+test_invalid_input (test_loan.LoanTests.test_invalid_input) ... ok
+test_known_repayment (test_loan.LoanTests.test_known_repayment) ... ok
+test_release_tamper_and_type_mismatch (test_loan.LoanTests.test_release_tamper_and_type_mismatch) ... ok
+test_seeded_financial_invariants (test_loan.LoanTests.test_seeded_financial_invariants) ... ok
+test_unsupported_locale (test_loan.LoanTests.test_unsupported_locale) ... ok
+test_zero_rate (test_loan.LoanTests.test_zero_rate) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 12.180s
+
+OK

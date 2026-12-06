@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fo:root xmlns:fo="http://www.w3.org/1999/XSL/Format" font-family="Helvetica" font-size="10pt" color="#20272c">
+  <fo:layout-master-set>
+    <fo:simple-page-master master-name="A4" page-width="210mm" page-height="297mm" margin="19mm">
+      <fo:region-body margin-bottom="12mm"/>
+      <fo:region-after extent="9mm"/>
+    </fo:simple-page-master>
+  </fo:layout-master-set>
+  <fo:page-sequence master-reference="A4">
+    <fo:static-content flow-name="xsl-region-after">
+      <fo:block border-top="0.5pt solid #9faeb5" padding-top="4pt" font-size="8pt" text-align="end">Pagina<fo:page-number/> / <fo:page-number-citation-last ref-id="statement-end"/></fo:block>
+    </fo:static-content>
+    <fo:flow flow-name="xsl-region-body">
+      <fo:block border-top="3pt solid #264a59" padding-top="10pt" font-weight="bold" letter-spacing="1pt">HELVETIA / DEMO</fo:block>
+      <fo:block font-size="23pt" space-before="25pt" space-after="15pt">Estratto conto</fo:block>
+      <fo:block>Conto: DEMO-0042</fo:block>
+      <fo:block>Periodo del rendiconto: 1 nov 2026 – 30 nov 2026</fo:block>
+      <fo:block space-after="16pt">Riferimento: ST-2026-11</fo:block>
+      <fo:block font-size="13pt" space-after="6pt">Saldo iniziale: CHF 1’000.00</fo:block>
+      <fo:block font-size="13pt" space-after="18pt">Saldo finale: CHF 1’225.10</fo:block>
+      <fo:table table-layout="fixed" width="100%">
+        <fo:table-column column-width="28%"/>
+        <fo:table-column column-width="42%"/>
+        <fo:table-column column-width="30%"/>
+        <fo:table-header background-color="#e9eef0">
+          <fo:table-row>
+            <fo:table-cell padding="6pt">
+              <fo:block font-weight="bold">Data contabile</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="6pt">
+              <fo:block font-weight="bold">Riferimento transazione</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="6pt">
+              <fo:block font-weight="bold">Importo</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+        </fo:table-header>
+        <fo:table-body>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>2 nov 2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-001</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 350.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15 nov 2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-002</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF-100.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>20 nov 2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-003</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF-24.90</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+        </fo:table-body>
+      </fo:table>
+      <fo:block id="statement-end" font-size="8pt" space-before="15pt">Estratto di esempio — documento non bancario</fo:block>
+    </fo:flow>
+  </fo:page-sequence>
+</fo:root>

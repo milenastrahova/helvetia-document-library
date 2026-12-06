@@ -1,0 +1,1089 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fo:root xmlns:fo="http://www.w3.org/1999/XSL/Format" font-family="Helvetica" font-size="10pt" color="#20272c">
+  <fo:layout-master-set>
+    <fo:simple-page-master master-name="A4" page-width="210mm" page-height="297mm" margin="19mm">
+      <fo:region-body margin-bottom="12mm"/>
+      <fo:region-after extent="9mm"/>
+    </fo:simple-page-master>
+  </fo:layout-master-set>
+  <fo:page-sequence master-reference="A4">
+    <fo:static-content flow-name="xsl-region-after">
+      <fo:block border-top="0.5pt solid #9faeb5" padding-top="4pt" font-size="8pt" text-align="end">Seite<fo:page-number/> / <fo:page-number-citation-last ref-id="statement-end"/></fo:block>
+    </fo:static-content>
+    <fo:flow flow-name="xsl-region-body">
+      <fo:block border-top="3pt solid #264a59" padding-top="10pt" font-weight="bold" letter-spacing="1pt">HELVETIA / DEMO</fo:block>
+      <fo:block font-size="23pt" space-before="25pt" space-after="15pt">Kontoauszug</fo:block>
+      <fo:block>Konto: DEMO-0042</fo:block>
+      <fo:block>Abrechnungszeitraum: 01.11.2026 – 30.11.2026</fo:block>
+      <fo:block space-after="16pt">Referenz: ST-2026-11</fo:block>
+      <fo:block font-size="13pt" space-after="6pt">Anfangssaldo: CHF 1’000.00</fo:block>
+      <fo:block font-size="13pt" space-after="18pt">Schlusssaldo: CHF 1’095.00</fo:block>
+      <fo:table table-layout="fixed" width="100%">
+        <fo:table-column column-width="28%"/>
+        <fo:table-column column-width="42%"/>
+        <fo:table-column column-width="30%"/>
+        <fo:table-header background-color="#e9eef0">
+          <fo:table-row>
+            <fo:table-cell padding="6pt">
+              <fo:block font-weight="bold">Buchungsdatum</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="6pt">
+              <fo:block font-weight="bold">Transaktionsreferenz</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="6pt">
+              <fo:block font-weight="bold">Betrag</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+        </fo:table-header>
+        <fo:table-body>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0000</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0001</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0002</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0003</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0004</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0005</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0006</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0007</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0008</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0009</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0010</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0011</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0012</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0013</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0014</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0015</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0016</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0017</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0018</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0019</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0020</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0021</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0022</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0023</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0024</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0025</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0027</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0028</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0029</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0030</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0031</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0032</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0033</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0034</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0035</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0036</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0037</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0038</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0039</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0040</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0041</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0042</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0043</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0044</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0045</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0046</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0047</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0048</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0049</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0050</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0051</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0052</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0053</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0054</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0055</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0056</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0057</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0058</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0059</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0060</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0061</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0062</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0063</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0064</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0065</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0066</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0067</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0068</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0069</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0070</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0071</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0072</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0073</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0074</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0075</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0076</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0077</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0078</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0079</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0080</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0081</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0082</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0083</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0084</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0085</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0086</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0087</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0088</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0089</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0090</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0091</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0092</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0093</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block>15.11.2026</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block wrap-option="wrap">TX-LONG-0094</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="5pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+        </fo:table-body>
+      </fo:table>
+      <fo:block id="statement-end" font-size="8pt" space-before="15pt">Musterkontoauszug — kein Bankdokument</fo:block>
+    </fo:flow>
+  </fo:page-sequence>
+</fo:root>

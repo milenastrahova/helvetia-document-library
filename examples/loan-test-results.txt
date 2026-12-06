@@ -1,0 +1,16 @@
+test_all_locales_pdf_pagination_and_order (test_loan.LoanTests.test_all_locales_pdf_pagination_and_order) ... ok
+test_anchor_date_and_leap_year (test_loan.LoanTests.test_anchor_date_and_leap_year) ... ok
+test_dtd_and_size (test_loan.LoanTests.test_dtd_and_size) ... ok
+test_fo_row_structure_and_total (test_loan.LoanTests.test_fo_row_structure_and_total) ... ok
+test_half_cent_rounds_up (test_loan.LoanTests.test_half_cent_rounds_up) ... ok
+test_invalid_input (test_loan.LoanTests.test_invalid_input) ... ok
+test_known_repayment (test_loan.LoanTests.test_known_repayment) ... ok
+test_release_tamper_and_type_mismatch (test_loan.LoanTests.test_release_tamper_and_type_mismatch) ... ok
+test_seeded_financial_invariants (test_loan.LoanTests.test_seeded_financial_invariants) ... ok
+test_unsupported_locale (test_loan.LoanTests.test_unsupported_locale) ... ok
+test_zero_rate (test_loan.LoanTests.test_zero_rate) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 3.133s
+
+OK

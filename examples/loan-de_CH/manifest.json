@@ -1,0 +1,19 @@
+{
+  "document_type": "loan",
+  "template_release": "1.0.0",
+  "locale": "de_CH",
+  "source_sha256": "d91cf47dad06adb58ff8312d80cb3926e6a2c8c65ec3b979bc4ee3f2caa035a7",
+  "installment_count": 120,
+  "renderer": "WeasyPrint (HTML/CSS)",
+  "template_hashes": {
+    "loan-fo.xsl": "d56a1a3ce43c40690cf1538af14a397feab0e9910475ab8994e44fd8b5276759",
+    "loan-html.xsl": "8deaa843bb750d71d1647f5037d2e0b1dfa2de916a245b5379291f3fbdac369b",
+    "loan-labels.json": "9fdd20cb830b5d56b5fd78ef47f045ed2d571596eab036cac935bfb02cefbd23",
+    "loan.xsd": "9c9e72def65dceaad9177149fbeab8f54e7a2a29f9bb7caefb67a208adad1dfa"
+  },
+  "artifacts": {
+    "loan.html": "bec4d53ac5d344613392358f1c63a09ecf27b6d00a0b3e0480fc6d3d0de8c251",
+    "loan.fo": "f1c1caa2945c438480f86b4e495ed523b10e9f674276fdb176f6e1a7485d8e64",
+    "loan.pdf": "1e1507579b583e642e44bc2de1a920ce7ceda745106b35eea50c5e65bf75bf88"
+  }
+}

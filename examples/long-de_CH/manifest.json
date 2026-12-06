@@ -1,0 +1,18 @@
+{
+  "template_release": "1.1.0",
+  "template_hashes": {
+    "labels.json": "42bfec6204687768ba2d4df84113180c353a9c282b6a47531d65cd1190b8be6d",
+    "statement-fo.xsl": "96a2f3344fde57434f48553b12bcb7e59621cdafb03c7d279e66d0c18d868d0b",
+    "statement-html.xsl": "6e4f19d7e855c2f0675e786646b469697248e4e00bc2ccafb7071805132db593",
+    "statement.xsd": "884c68dd0dafd49066e93783a4a71e68b8d3fe5c115eb41c5757caeca6493bce"
+  },
+  "locale": "de_CH",
+  "source_sha256": "7b27bd760f56594f619150298aaad7189d5c09c92bcdd4f968dafb4e55d6b3cc",
+  "transaction_count": 95,
+  "renderer": "WeasyPrint (HTML/CSS)",
+  "artifacts": {
+    "statement.html": "3ca486fb139b651b6700b7196ef06eecf1d21f42dcdb96419908f38c995414a1",
+    "statement.fo": "a391667fe32688b76eb6f0c576729e42fa8c449cd13e527705d105e0d1ce4508",
+    "statement.pdf": "c72c0b11101c43fee6c839c67ec67b937fa0b1780faea28650e729b0bdf59b54"
+  }
+}

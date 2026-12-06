@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+  <xs:element name="loan">
+    <xs:complexType>
+      <xs:attribute name="reference" type="xs:string" use="required"/>
+      <xs:attribute name="currency" use="required"><xs:simpleType><xs:restriction base="xs:string"><xs:enumeration value="CHF"/><xs:enumeration value="EUR"/></xs:restriction></xs:simpleType></xs:attribute>
+      <xs:attribute name="principal" type="xs:decimal" use="required"/>
+      <xs:attribute name="annualRateBps" use="required"><xs:simpleType><xs:restriction base="xs:nonNegativeInteger"><xs:maxInclusive value="2500"/></xs:restriction></xs:simpleType></xs:attribute>
+      <xs:attribute name="months" use="required"><xs:simpleType><xs:restriction base="xs:positiveInteger"><xs:maxInclusive value="360"/></xs:restriction></xs:simpleType></xs:attribute>
+      <xs:attribute name="firstDue" type="xs:date" use="required"/>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

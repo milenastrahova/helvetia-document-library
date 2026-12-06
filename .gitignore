@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+*.db
+*.db-wal
+*.db-shm
+
+# Local generated files and credentials
+/build/
+/build-log.txt
+/.env
+/.env.*
+*.log

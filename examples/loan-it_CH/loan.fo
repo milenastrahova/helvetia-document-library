@@ -1,0 +1,2461 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fo:root xmlns:fo="http://www.w3.org/1999/XSL/Format" font-family="Helvetica" font-size="9pt" color="#20272c">
+  <fo:layout-master-set>
+    <fo:simple-page-master master-name="A4" page-width="210mm" page-height="297mm" margin="15mm">
+      <fo:region-body margin-top="8mm" margin-bottom="9mm"/>
+      <fo:region-before extent="7mm"/>
+      <fo:region-after extent="8mm"/>
+    </fo:simple-page-master>
+  </fo:layout-master-set>
+  <fo:page-sequence master-reference="A4">
+    <fo:static-content flow-name="xsl-region-before">
+      <fo:block font-size="8pt">HELVETIA / SAMPLE</fo:block>
+    </fo:static-content>
+    <fo:static-content flow-name="xsl-region-after">
+      <fo:block text-align="end" font-size="8pt">Pagina<fo:page-number/> / <fo:page-number-citation-last ref-id="loan-end"/></fo:block>
+    </fo:static-content>
+    <fo:flow flow-name="xsl-region-body">
+      <fo:block font-size="21pt" border-top="2pt solid #264a59" padding-top="10pt" space-after="12pt">Piano di rimborso</fo:block>
+      <fo:block>Riferimento prestito: DEMO-LN-2026-001</fo:block>
+      <fo:block>Capitale erogato: CHF 48’000.01</fo:block>
+      <fo:block>Tasso annuo nominale: 5.40%</fo:block>
+      <fo:block>Rate mensili: 120</fo:block>
+      <fo:block>Interessi totali: CHF 13’068.00</fo:block>
+      <fo:block font-weight="bold">Rimborso totale: CHF 61’068.01</fo:block>
+      <fo:block font-size="8pt" space-before="8pt" space-after="12pt">Esempio a quota capitale costante. Interesse mensile sul saldo iniziale, arrotondato al centesimo. Senza spese, imposte o calcolo del tasso annuo effettivo. Non è un'offerta di credito.</fo:block>
+      <fo:table table-layout="fixed" width="100%" font-size="8pt">
+        <fo:table-column column-width="7%"/>
+        <fo:table-column column-width="17%"/>
+        <fo:table-column column-width="19%"/>
+        <fo:table-column column-width="19%"/>
+        <fo:table-column column-width="19%"/>
+        <fo:table-column column-width="19%"/>
+        <fo:table-header background-color="#e9eef0">
+          <fo:table-row>
+            <fo:table-cell padding="4pt">
+              <fo:block font-weight="bold">N.</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt">
+              <fo:block font-weight="bold">Scadenza</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt">
+              <fo:block font-weight="bold">Capitale</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt">
+              <fo:block font-weight="bold">Interessi</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt">
+              <fo:block font-weight="bold">Rata</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt">
+              <fo:block font-weight="bold">Residuo</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+        </fo:table-header>
+        <fo:table-body>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">1</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.01.27</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.01</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 216.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 616.01</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 47’600.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">2</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">28.02.27</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 214.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 614.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 47’200.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">3</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.03.27</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 212.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 612.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 46’800.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">4</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.04.27</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 210.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 610.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 46’400.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">5</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.05.27</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 208.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 608.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 46’000.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">6</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.06.27</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 207.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 607.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 45’600.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">7</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.07.27</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 205.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 605.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 45’200.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">8</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.08.27</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 203.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 603.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 44’800.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">9</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.09.27</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 201.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 601.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 44’400.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">10</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.10.27</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 199.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 599.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 44’000.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">11</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.11.27</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 198.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 598.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 43’600.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">12</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.12.27</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 196.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 596.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 43’200.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">13</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.01.28</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 194.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 594.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 42’800.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">14</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">29.02.28</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 192.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 592.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 42’400.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">15</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.03.28</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 190.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 590.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 42’000.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">16</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.04.28</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 189.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 589.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 41’600.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">17</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.05.28</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 187.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 587.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 41’200.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">18</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.06.28</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 185.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 585.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 40’800.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">19</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.07.28</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 183.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 583.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 40’400.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.08.28</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 181.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 581.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 40’000.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">21</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.09.28</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 180.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 580.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 39’600.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">22</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.10.28</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 178.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 578.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 39’200.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">23</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.11.28</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 176.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 576.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 38’800.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">24</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.12.28</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 174.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 574.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 38’400.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">25</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.01.29</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 172.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 572.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 38’000.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">26</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">28.02.29</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 171.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 571.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 37’600.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">27</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.03.29</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 169.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 569.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 37’200.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">28</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.04.29</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 167.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 567.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 36’800.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">29</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.05.29</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 165.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 565.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 36’400.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.06.29</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 163.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 563.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 36’000.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.07.29</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 162.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 562.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 35’600.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">32</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.08.29</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 160.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 560.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 35’200.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">33</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.09.29</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 158.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 558.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 34’800.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">34</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.10.29</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 156.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 556.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 34’400.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">35</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.11.29</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 154.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 554.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 34’000.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">36</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.12.29</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 153.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 553.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 33’600.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">37</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.01.30</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 151.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 551.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 33’200.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">38</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">28.02.30</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 149.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 549.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 32’800.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">39</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.03.30</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 147.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 547.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 32’400.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.04.30</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 145.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 545.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 32’000.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">41</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.05.30</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 144.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 544.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 31’600.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">42</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.06.30</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 142.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 542.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 31’200.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">43</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.07.30</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 140.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 540.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 30’800.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">44</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.08.30</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 138.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 538.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 30’400.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">45</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.09.30</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 136.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 536.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 30’000.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">46</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.10.30</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 135.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 535.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 29’600.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">47</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.11.30</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 133.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 533.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 29’200.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">48</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.12.30</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 131.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 531.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 28’800.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">49</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.01.31</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 129.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 529.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 28’400.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">50</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">28.02.31</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 127.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 527.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 28’000.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">51</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.03.31</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 126.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 526.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 27’600.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">52</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.04.31</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 124.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 524.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 27’200.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">53</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.05.31</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 122.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 522.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 26’800.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">54</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.06.31</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 120.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 520.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 26’400.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">55</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.07.31</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 118.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 518.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 26’000.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">56</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.08.31</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 117.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 517.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 25’600.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">57</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.09.31</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 115.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 515.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 25’200.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">58</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.10.31</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 113.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 513.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 24’800.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">59</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.11.31</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 111.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 511.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 24’400.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.12.31</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 109.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 509.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 24’000.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">61</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.01.32</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 108.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 508.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 23’600.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">62</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">29.02.32</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 106.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 506.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 23’200.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">63</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.03.32</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 104.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 504.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 22’800.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">64</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.04.32</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 102.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 502.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 22’400.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">65</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.05.32</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 100.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 500.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 22’000.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">66</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.06.32</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 99.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 499.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 21’600.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">67</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.07.32</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 97.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 497.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 21’200.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">68</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.08.32</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 95.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 495.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 20’800.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">69</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.09.32</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 93.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 493.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 20’400.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">70</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.10.32</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 91.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 491.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 20’000.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">71</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.11.32</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 90.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 490.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 19’600.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">72</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.12.32</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 88.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 488.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 19’200.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">73</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.01.33</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 86.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 486.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 18’800.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">74</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">28.02.33</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 84.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 484.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 18’400.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">75</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.03.33</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 82.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 482.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 18’000.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">76</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.04.33</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 81.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 481.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 17’600.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">77</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.05.33</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 79.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 479.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 17’200.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">78</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.06.33</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 77.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 477.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 16’800.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">79</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.07.33</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 75.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 475.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 16’400.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.08.33</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 73.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 473.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 16’000.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">81</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.09.33</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 72.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 472.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 15’600.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">82</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.10.33</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 70.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 470.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 15’200.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">83</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.11.33</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 68.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 468.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 14’800.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">84</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.12.33</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 66.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 466.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 14’400.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">85</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.01.34</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 64.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 464.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 14’000.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">86</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">28.02.34</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 63.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 463.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 13’600.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">87</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.03.34</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 61.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 461.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 13’200.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">88</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.04.34</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 59.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 459.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 12’800.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">89</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.05.34</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 57.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 457.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 12’400.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">90</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.06.34</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 55.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 455.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 12’000.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">91</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.07.34</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 54.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 454.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 11’600.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">92</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.08.34</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 52.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 452.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 11’200.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">93</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.09.34</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 50.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 450.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 10’800.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">94</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.10.34</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 48.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 448.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 10’400.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">95</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.11.34</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 46.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 446.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 10’000.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">96</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.12.34</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 45.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 445.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 9’600.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">97</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.01.35</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 43.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 443.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 9’200.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">98</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">28.02.35</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 41.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 441.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 8’800.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">99</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.03.35</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 39.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 439.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 8’400.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">100</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.04.35</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 37.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 437.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 8’000.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">101</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.05.35</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 36.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 436.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 7’600.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">102</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.06.35</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 34.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 434.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 7’200.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">103</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.07.35</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 32.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 432.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 6’800.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">104</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.08.35</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 30.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 430.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 6’400.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">105</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.09.35</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 28.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 428.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 6’000.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">106</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.10.35</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 27.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 427.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 5’600.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">107</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.11.35</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 25.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 425.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 5’200.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">108</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.12.35</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 23.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 423.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 4’800.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">109</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.01.36</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 21.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 421.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 4’400.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">110</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">29.02.36</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 19.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 419.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 4’000.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">111</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.03.36</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 18.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 418.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 3’600.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">112</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.04.36</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 16.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 416.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 3’200.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">113</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.05.36</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 14.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 414.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 2’800.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">114</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.06.36</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 12.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 412.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 2’400.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">115</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.07.36</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 10.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 410.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 2’000.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">116</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.08.36</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 9.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 409.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1’600.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">117</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.09.36</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 7.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 407.20</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1’200.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">118</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.10.36</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 5.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 405.40</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 800.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">119</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">30.11.36</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 3.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 403.60</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+          <fo:table-row keep-together.within-page="always">
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">120</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="start">31.12.36</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 400.00</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 1.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 401.80</fo:block>
+            </fo:table-cell>
+            <fo:table-cell padding="4pt" border-bottom="0.5pt solid #d5dadc">
+              <fo:block text-align="end">CHF 0.00</fo:block>
+            </fo:table-cell>
+          </fo:table-row>
+        </fo:table-body>
+      </fo:table>
+      <fo:block id="loan-end"/>
+    </fo:flow>
+  </fo:page-sequence>
+</fo:root>
